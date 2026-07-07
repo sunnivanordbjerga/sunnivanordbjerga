@@ -9,5 +9,5 @@ Computer Science student at the University of Bergen (UiB) with an interest in s
 </div>
 
 ## Currently working on:
-- Developing an administrative BikeShare dashboard using Python, SQLite and Shiny
-- Building a personal portfolio website using TypeScript and .NET
+- Developing an administrative BikeShare dashboard with Python, SQLite and Shiny
+- Building a personal portfolio website with TypeScript and .NET
