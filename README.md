@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align='center'>Sunniva Nord Bjerga</h1>
 
-<!--
-**sunnivanordbjerga/sunnivanordbjerga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the University of Bergen (UiB) with an interest in software development, information architecture, and user-centered design. I enjoy designing and building applications that combine solid engineering with intuitive user experiences.
 
-Here are some ideas to get you started:
+<div align = 'center'>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,java,sqlite,html,css,git,figma&theme=light" />
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on:
+- Developing an administrative BikeShare dashboard using Python, SQLite and Shiny
+- Building a personal portfolio website using TypeScript and .NET
