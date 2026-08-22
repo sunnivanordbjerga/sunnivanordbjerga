@@ -9,5 +9,6 @@ Computer Science student at the University of Bergen (UiB) with an interest in s
 </div>
 
 ## Currently working on:
-- Developing an administrative BikeShare dashboard with Python, SQLite and Shiny
-- Building a personal portfolio website with TypeScript and .NET
+- My 4th semester of Informatics by:
+-   Learning Haskell and functional programming
+-   Building a foundation in cybersecurity and calculus
