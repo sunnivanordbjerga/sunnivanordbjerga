@@ -9,6 +9,6 @@ Computer Science student at the University of Bergen (UiB) with an interest in s
 </div>
 
 ## Currently working on:
-- My 4th semester of Informatics by:
+- My 5th semester of Informatics by:
     - Learning Haskell and functional programming
     - Building a foundation in cybersecurity and calculus
